@@ -17,3 +17,4 @@ For example, in Boilerplate 4, we had effectively a single button style. In Boil
 * Remake jQuery-based components we want to keep with Vue.
 * Improve Fractal Theme so components feel more on par with Tailwind/Codyhouse. Consider a copy-to-clipboard button.
 * Consider removing components that we might be better off always using a third party lib for (Mobile Menu, Carousel.)
+* Identify gaps and create new components where needed
